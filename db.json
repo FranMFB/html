@@ -1,0 +1,51 @@
+{
+"ids": [1, 2],
+"destinos": ["París, Francia", "Roma, Italia"],
+"fechas_inicio": ["2026-04-10", "2026-06-01"],
+"fechas_fin": ["2026-04-15", "2026-06-06"],
+"transportes": ["avión", "tren"],
+
+"alojamientos_nombre": [
+"Hotel Central Paris",
+"Apartamentos Roma Centro"
+],
+"alojamientos_direccion": [
+"Rue Exemple 123, París",
+"Via Demo 45, Roma"
+],
+"alojamientos_tipo": [
+"hotel",
+"apartamento"
+],
+
+"presupuesto_moneda": ["EUR", "EUR"],
+"presupuesto_estimado": [1200, 900],
+"presupuesto_gastado": [0, 150],
+
+"viajeros_nombres": [
+["Ana", "Luis"],
+["Carlos"]
+],
+"viajeros_edades": [
+[28, 30],
+[35]
+],
+
+"actividades_nombres": [
+["Torre Eiffel", "Museo del Louvre"],
+["Coliseo", "Vaticano"]
+],
+"actividades_fechas": [
+["2026-04-11", "2026-04-12"],
+["2026-06-02", "2026-06-03"]
+],
+"actividades_reservadas": [
+[true, false],
+[true, true]
+],
+
+"notas": [
+"Llevar adaptador y revisar el clima antes de salir.",
+"Confirmar entradas con antelación."
+]
+}
